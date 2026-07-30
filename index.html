@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis XV Años</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos de FontAwesome para Google Maps, Waze, WhatsApp, etc. -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- ✉️ 1. PANTALLA INICIAL (Efecto Sobre) -->
+    <div id="pantalla-sobre" class="pantalla-sobre">
+        <div class="tarjeta-sobre">
+            <h1>Mis XV Años</h1>
+            <p>¡Tienes una invitación especial!</p>
+            <button id="btn-abrir" class="btn-abrir">✉️ Abrir Invitación</button>
+        </div>
+    </div>
+
+    <!-- 🎵 Audio de fondo (se activa al abrir) -->
+    <audio id="musica" loop>
+        <source src="Holes.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 📜 2. CONTENIDO DE LA INVITACIÓN -->
+    <div id="invitacion-contenido" class="oculto">
+        
+        <!-- Botón flotante para pausar/reproducir música -->
+        <button id="btn-musica" class="btn-flotante-audio">🎵</button>
+
+        <header class="hero">
+            <h2>Mis 15 Años</h2>
+            <h1 class="nombre-quinceanera">Avrili</h1>
+            <p class="frase">"Que este nuevo viaje esté lleno de aventuras, amigos sinceros y mucha felicidad."</p>
+        </header>
+
+        <hr>
+
+        <!-- ⏱️ 3. CUENTA REGRESIVA -->
+        <section class="seccion countdown-container">
+            <h3>Faltan tan solo:</h3>
+            <div id="countdown" class="countdown">
+                <div><span id="dias">00</span><small>Días</small></div>
+                <div><span id="horas">00</span><small>Horas</small></div>
+                <div><span id="minutos">00</span><small>Min</small></div>
+                <div><span id="segundos">00</span><small>Seg</small></div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- 📍 4. UBICACIÓN INTERACTIVA -->
+        <section class="seccion">
+            <h3> ¿Dónde y Cuándo?</h3>
+            <div class="tarjeta-evento">
+                <h4>Recepción & Fiesta</h4>
+                <p> Viernes 18 de Septiembre de 2026</p>
+                <p>⏰ 6:00 PM</p>
+                <p>🏢 Salon de Eventos "Arzola"</p>
+                <div class="botones-mapa">
+                    <a href="https://maps.app.goo.gl/zw59wn9mxRAKipGBA?g_st=aw" target="_blank" class="btn-mapa gmaps">Google Maps</a>
+                   
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <!-- 👗 5. CÓDIGO DE VESTIMENTA -->
+        <section class="seccion">
+            <h3> Dress Code</h3>
+            <p><strong>Formal / Elegante</strong></p>
+            <p class="nota-vestimenta">✨ *El color Rosa está reservado solo para la festejada.*</p>
+        </section>
+
+        <hr>
+
+        <!-- 📱 6. CONFIRMACIÓN POR WHATSAPP -->
+        <section class="seccion">
+            <h3> Confirmar Asistencia</h3>
+            <form id="form-confirmacion" class="formulario">
+                <label for="nombre">Tu Nombre o Nombre de Familia:</label>
+                <input type="text" id="nombre" placeholder="Ej. Familia Pérez" required>
+
+                <label for="asistencia">¿Nos acompañarás?</label>
+                <select id="asistencia">
+                    <option value="¡Sí, ahí estaré celebrando contigo!">¡Sí, asistiré!</option>
+                    <option value="Lo siento mucho, no podré asistir.">Lamentablemente no podré ir</option>
+                </select>
+
+                <label for="pases">Número de pases a confirmar:</label>
+                <input type="number" id="pases" min="1" max="10" value="1" required>
+
+                <button type="submit" class="btn-whatsapp">
+                    Confirmar por WhatsApp
+                </button>
+            </form>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
